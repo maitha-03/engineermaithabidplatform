@@ -1,0 +1,22 @@
+{
+  "name": "job-bid-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Job Bid Platform – aggregates jobs posted in the past 24 hours from LinkedIn, Jobright, Hiring Cafe and Job Harbor, daily.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "fetch": "node server/cli-fetch.js",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "dotenv": "16.4.5",
+    "express": "4.21.1",
+    "node-cron": "3.0.3"
+  }
+}

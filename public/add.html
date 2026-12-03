@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add to Job Bid</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; display: grid; place-items: center; min-height: 100vh; background: #f1f5f9; color: #0f172a; }
+  .box { background: #fff; border-radius: 14px; padding: 26px 30px; max-width: 520px; box-shadow: 0 10px 30px rgba(15, 23, 42, .12); }
+  h1 { font-size: 18px; margin: 0 0 8px; }
+  p { margin: 6px 0; font-size: 14px; color: #334155; word-break: break-all; }
+  .ok { color: #15803d; } .err { color: #b91c1c; }
+  a { color: #0f766e; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1 id="h">Adding job…</h1>
+  <p id="u"></p>
+  <p id="m"></p>
+  <p><a href="/#/add">Open Add Links</a> to see the result.</p>
+</div>
+<script>
+  (async () => {
+    const q = new URLSearchParams(location.search);
+    const url = q.get('u') || '';
+    document.getElementById('u').textContent = url;
+    const h = document.getElementById('h');
+    const m = document.getElementById('m');
+    try {
+      const r = await fetch('/api/links/bookmark', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key: q.get('k') || '', url }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+      h.textContent = 'Sent to Job Bid'; h.className = 'ok';
+      m.textContent = 'It is being checked now. It appears on the job board if it meets your requirements; otherwise it is ignored (the reason is shown in Add Links). This tab closes by itself.';
+      setTimeout(() => window.close(), 4000);
+    } catch (e) {
+      h.textContent = 'Could not add this job'; h.className = 'err';
+      m.textContent = e.message;
+    }
+  })();
+</script>
+</body>
+</html>

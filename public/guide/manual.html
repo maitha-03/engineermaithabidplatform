@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Platform manual – ENGINEER MAITHA JOB BID PLATFORM</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, "Segoe UI", Arial, sans-serif; color: #0f172a; font-size: 11pt; line-height: 1.5; margin: 0; }
+  h1 { font-size: 22pt; margin: 0 0 6pt; color: #0f766e; }
+  h2 { font-size: 15pt; margin: 0 0 8pt; color: #0f766e; border-bottom: 2px solid #ccfbef; padding-bottom: 4pt; }
+  h3 { font-size: 12pt; margin: 12pt 0 4pt; }
+  p { margin: 0 0 7pt; }
+  ul { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 3pt; }
+  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(135deg, #0b1726, #0f766e); color: #fff; border-radius: 10pt; page-break-after: always; }
+  .cover .mark { width: 70pt; height: 70pt; border-radius: 16pt; background: #0f766e; border: 2pt solid #5eead4; font-size: 28pt; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 22pt; }
+  .cover .t { font-size: 26pt; font-weight: 800; }
+  .cover .s { font-size: 14pt; color: #ccfbef; margin-top: 10pt; }
+  .cover .d { font-size: 10pt; color: #99f6e4; margin-top: 40pt; }
+  section { page-break-before: always; }
+  section.first { page-break-before: auto; }
+  img.shot { width: 100%; border: 1px solid #cbd5e1; border-radius: 6pt; margin: 6pt 0 10pt; }
+  img.phone { height: 120mm; border: 1px solid #cbd5e1; border-radius: 10pt; float: right; margin: 0 0 8pt 12pt; }
+  .note { background: #ecfdf5; border: 1.5pt solid #16a34a; color: #14532d; border-radius: 6pt; padding: 7pt 10pt; margin: 8pt 0; }
+  .warn { background: #fffbeb; border: 1.5pt solid #d97706; color: #7c2d12; border-radius: 6pt; padding: 7pt 10pt; margin: 8pt 0; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 10pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 5pt 7pt; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; }
+  .toc li { margin-bottom: 4pt; }
+  .tag { display: inline-block; font-size: 8.5pt; font-weight: 700; padding: 1pt 5pt; border-radius: 4pt; }
+  .t-r { background: #dcfce7; color: #15803d; } .t-f { background: #fee2e2; color: #b91c1c; } .t-o { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="mark">EM</div>
+  <div class="t">ENGINEER MAITHA<br>JOB BID PLATFORM</div>
+  <div class="s">Platform manual for bidders</div>
+  <div class="d">How to find, filter and apply to jobs</div>
+</div>
+
+<section class="first">
+  <h1>Contents</h1>
+  <ol class="toc">
+    <li>What the platform does</li>
+    <li>The Job Board</li>
+    <li>Filters</li>
+    <li>Applying and the "Applied" mark</li>
+    <li>The profile, which jobs to apply to, and the application answers</li>
+    <li>Jobs Opened</li>
+    <li>Jobs Per Day</li>
+    <li>Bonus Links</li>
+    <li>Using the platform on a phone</li>
+    <li>Admin pages (for the admin only)</li>
+    <li>What is never shown</li>
+    <li>Questions and tips</li>
+  </ol>
+
+  <h2>1. What the platform does</h2>
+  <p>The platform collects software-engineering jobs from many places: LinkedIn, Jobright, RemoteYeah, Workable, Y Combinator and more than a thousand company career boards (Greenhouse, Lever, Ashby, Workday, Oracle, UKG and others). It checks every job and shows only the ones worth bidding on.</p>
+  <p>New jobs arrive all day: the main sites are checked every minute, company boards every few minutes. You don't need to refresh; the board updates itself.</p>
+  <div class="note"><strong>Every job on the Job Board</strong> is fully remote, open to the United States or Canada, posted in the last 7 days, and opens the <strong>employer's own application page</strong>. Never Easy Apply.</div>
+</section>
+
+<section>
+  <h2>2. The Job Board</h2>
+  <img class="shot" src="shots/02.png" alt="Job Board">
+  <p>The Job Board is the main page. The green note at the top, <strong>"All these jobs are filtered and checked, ready for bidding"</strong>, means each job has passed every check: its apply page was opened and it loads, scrolls and has an application form.</p>
+  <h3>Each job row shows</h3>
+  <ul>
+    <li><span class="tag t-r">Remote</span> and, when it applies, red tags: <span class="tag t-f">Clearance</span> <span class="tag t-f">Drug test</span> <span class="tag t-f">Government</span>, if the job mentions them.</li>
+    <li>The job title, the company, when it was posted, the location, salary (when given) and job type.</li>
+    <li>The application system (Greenhouse, Workday, Ashby…), the green <strong>Apply</strong> button, and <strong>×</strong> to hide a job you're not interested in.</li>
+  </ul>
+  <p>Jobs are sorted <strong>Newest</strong> first; switch to <strong>Salary</strong> at the top right of the list.</p>
+</section>
+
+<section>
+  <h2>3. Filters</h2>
+  <img class="shot" src="shots/03.png" alt="Filters">
+  <table>
+    <tr><th>Filter</th><th>What it does</th></tr>
+    <tr><td>Posted</td><td>When the job was posted on the site: All, Today, Past hour, 3 / 12 / 24 / 48 hours, Past 3–7 days. Each option shows its number of jobs.</td></tr>
+    <tr><td>Data Engineer</td><td>Only Data / AI / ML roles (Data Engineer, Data Scientist, AI / ML / MLOps Engineer…).</td></tr>
+    <tr><td>Applied / Not applied</td><td>Jobs you already applied to from this laptop, or the ones you haven't.</td></tr>
+    <tr><td>Country</td><td>United States, Canada.</td></tr>
+    <tr><td>Source</td><td>Where the job was found (LinkedIn, Jobright, Company boards…).</td></tr>
+    <tr><td>Type, Salary, Company</td><td>Full-time / contract…, a minimum salary, or one company.</td></tr>
+    <tr><td>Clearance, Drug test, Government job</td><td>Any / No / Yes. Choose <strong>No</strong> to hide jobs that need a security clearance, a drug test, or are government work.</td></tr>
+  </table>
+  <p>The search box finds words in the title, company, skills or location (for example "React" or "Toronto"). <strong>Clear all</strong> removes your filters.</p>
+</section>
+
+<section>
+  <h2>4. Applying and the "Applied" mark</h2>
+  <img class="shot" src="shots/04.png" alt="Applying">
+  <ul>
+    <li>Click <strong>Apply</strong>: the employer's application page opens in a new tab. Fill in the application there.</li>
+    <li>On your laptop, that job's button turns red <strong>"✓ Applied"</strong>, so you can see what you've done. Other bidders don't see your marks.</li>
+    <li>The mark is tied to your laptop, so it's the same in Chrome, Edge or any browser on it.</li>
+    <li>A job you applied to stays on your board (marked Applied) for 7 days.</li>
+  </ul>
+  <div class="warn">Clicking Apply counts as applied, even if you close the tab. Use <strong>Jobs Opened → Unmark</strong> if you clicked by mistake.</div>
+</section>
+
+<section id="profile">
+  <h2>5. The profile, which jobs to apply to, and the application answers</h2>
+  <div class="warn" style="background:#fef2f2;border-color:#dc2626;color:#7f1d1d"><strong style="font-size:12.5pt">YOU MUST</strong><ul style="margin:4pt 0 0">
+    <li>Use <strong>only the personal details given by the admin</strong> on the profile you are using.</li>
+    <li>On <strong>Race</strong>, select <strong>the race given by the admin on the profile you are using</strong>, never your own.</li>
+    <li>Any question you don't know, <strong>ask the AI tool given</strong> by the admin. Never guess.</li>
+  </ul></div>
+  <h3>Profile example</h3>
+  <table>
+    <tr><td>Full name</td><td><strong>Brennan Moore</strong></td></tr>
+    <tr><td>First name</td><td><strong>Brennan</strong></td></tr>
+    <tr><td>Last name</td><td><strong>Moore</strong></td></tr>
+    <tr><td>Phone</td><td><strong>+1 233 953 2470</strong></td></tr>
+    <tr><td>Country</td><td><strong>United States</strong></td></tr>
+    <tr><td>State</td><td><strong>North Carolina</strong></td></tr>
+    <tr><td>City</td><td><strong>Burlington</strong></td></tr>
+    <tr><td>Street</td><td><strong>2484 Hoskins RD</strong></td></tr>
+    <tr><td>Zip code</td><td><strong>27215</strong></td></tr>
+    <tr><td>LinkedIn</td><td><strong>https://www.linkedin.com/in/brennan-keoni-moore-211887403</strong></td></tr>
+  </table>
+  <h3>Which jobs to apply to</h3>
+  <div class="warn"><ul style="margin:0">
+    <li>Only <strong>100% remote</strong> jobs.</li>
+    <li>Not hybrid, not onsite, and <strong>no relocation</strong>.</li>
+    <li><strong>No security clearance.</strong></li>
+    <li>Full-time, part-time or contract only (<strong>never internships</strong>).</li>
+  </ul></div>
+  <h3>When you apply</h3>
+  <p>Apply with the resume, a cover letter and the profile. Always make these selections:</p>
+  <table>
+    <tr><th>Question</th><th>Answer</th></tr>
+    <tr><td>Gender</td><td><strong>Male</strong></td></tr>
+    <tr><td>Are you Hispanic/Latino?</td><td><strong>No</strong></td></tr>
+    <tr style="background:#fef2f2"><td>Race<br><strong style="color:#b91c1c">MUST: select the race given by the admin on the profile you are using</strong></td><td><strong>White (on this profile)</strong></td></tr>
+    <tr><td>Veteran status</td><td><strong>Not a veteran</strong></td></tr>
+    <tr><td>Disability status</td><td><strong>No, I don't have a disability</strong></td></tr>
+    <tr><td>Are you at least 18 years of age?</td><td><strong>Yes</strong></td></tr>
+    <tr><td>Are you legally authorized to work in the US?</td><td><strong>Yes</strong></td></tr>
+    <tr><td>Will you now or in the future require sponsorship for employment visa status?</td><td><strong>No</strong></td></tr>
+    <tr><td>Have you worked at this company in the past?</td><td><strong>No</strong></td></tr>
+    <tr><td>How did you hear about us?</td><td><strong>LinkedIn / Job boards</strong></td></tr>
+    <tr><td>Do you hold a security clearance?</td><td><strong>No</strong></td></tr>
+    <tr><td>Are you currently working on … ?</td><td><strong>No</strong></td></tr>
+    <tr><td>Were you an employee of … ?</td><td><strong>No</strong></td></tr>
+    <tr><td>Do you have any family members or people … ?</td><td><strong>No</strong></td></tr>
+    <tr><td>Salary</td><td><strong>From the profile, e.g. 145k ~ 150k, but I'm flexible</strong></td></tr>
+    <tr><td>English level</td><td><strong>Native</strong></td></tr>
+    <tr><td>Skills: years of experience</td><td><strong>Ask the AI tool</strong></td></tr>
+    <tr><td>Other questions</td><td><strong>Ask the AI tool</strong></td></tr>
+  </table>
+
+  <h3 id="systems">Applying on each system (shown in the video)</h3>
+  <table>
+    <tr><th>System</th><th>How to recognise it</th><th>What to expect</th></tr>
+    <tr><td><strong>Greenhouse</strong></td><td>job-boards.greenhouse.io</td><td>One page: description, then the form. Dropdowns: type, then pick. Race appears after "Hispanic/Latino: No".</td></tr>
+    <tr><td><strong>Ashby</strong></td><td>jobs.ashbyhq.com</td><td>Overview and Application tabs. Yes/No buttons and round options for gender, race and veteran status.</td></tr>
+    <tr><td><strong>Workday</strong></td><td>…myworkdayjobs.com</td><td>Click Apply, then <strong>Apply Manually</strong>. Create an account (email given by the admin), verify it, then: My Information → My Experience → Application Questions → Voluntary Disclosures → Self Identify → Review → Submit.</td></tr>
+    <tr><td><strong>JobDiva</strong></td><td>…jobdiva.com (staffing companies)</td><td>Upload the resume, fill the contact details, answer work authorization, contract type and pay, then the voluntary questions, and Submit.</td></tr>
+  </table>
+  <div class="warn" style="background:#fef2f2;border-color:#dc2626;color:#7f1d1d">On every system: <strong>only the admin's profile details</strong>, <strong>the race on the profile</strong>, and <strong>ask the AI tool</strong> for anything you don't know.</div>
+</section>
+
+<section>
+  <h2>6. Jobs Opened</h2>
+  <img class="shot" src="shots/05.png" alt="Jobs Opened">
+  <p>Every job you applied to from this laptop, newest first, with when you opened it. You can open the application again, <strong>Unmark</strong> a job (it returns to the board as not applied) or remove it from the list.</p>
+
+  <h2 style="margin-top:14pt">7. Jobs Per Day</h2>
+  <img class="shot" src="shots/06.png" alt="Jobs Per Day">
+  <p>How many jobs were posted on each day (left) and the list for the day you pick (right), with an Apply button on each. It updates live while open.</p>
+</section>
+
+<section>
+  <h2>8. Bonus Links</h2>
+  <img class="shot" src="shots/09.png" alt="Bonus Links">
+  <p>Bonus Links has more <strong>remote jobs with your titles</strong>, posted in the last 7 days, that are <strong>not on the Job Board yet</strong>. They are good for applying: an alternative to the Job Board.</p>
+  <ul>
+    <li>Each shows why it isn't on the Job Board yet, for example <span class="tag t-o">Page check failed: did not load</span> or <span class="tag t-o">Waiting to be checked</span>. Open the page and check it before applying.</li>
+    <li>When a job passes its checks, it moves to the Job Board by itself.</li>
+    <li>Filters here: Data Engineer, Posted and Country. Newest to oldest.</li>
+    <li>A Bonus job you apply to goes to Jobs Opened and shows "✓ Applied" in Bonus Links.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>9. Using the platform on a phone</h2>
+  <img class="phone" src="shots/phone.png" alt="Phone">
+  <p>Open the same address on a phone: the platform switches to a mobile layout by itself.</p>
+  <ul>
+    <li>Tap <strong>☰</strong> (top left) to open the menu.</li>
+    <li>Job cards show the full title and a large <strong>Apply</strong> button.</li>
+    <li>Swipe the filter row sideways to see every filter.</li>
+  </ul>
+  <div style="clear:both"></div>
+
+  <h2>10. Admin pages (for the admin only)</h2>
+  <img class="shot" src="shots/07.png" alt="See Links (admin)"><img class="shot" src="shots/08.png" alt="Add Links (admin)">
+  <p>These pages ask for the <strong>admin password every time</strong> they're opened:</p>
+  <ul>
+    <li><strong>See Links</strong>: every job link per day or date range, to copy or download as a text file.</li>
+    <li><strong>Add Links</strong>: add job links by hand (paste, a bookmarks file, or the "Add to Job Bid" bookmark button). Only links that meet the rules are added.</li>
+    <li><strong>Settings</strong>: link accounts (LinkedIn, Jobright…), job rules, searches, sources, schedule, appearance and the admin password.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>11. What is never shown</h2>
+  <ul>
+    <li>Hybrid or on-site jobs (remote only).</li>
+    <li>Jobs outside the United States and Canada.</li>
+    <li>LinkedIn Easy Apply, or any link that isn't the employer's own application page.</li>
+    <li>Re-posting sites (sites that copy other companies' jobs), and duplicates of the same job.</li>
+    <li>Titles with these words: Security, Technical, Consultant, Member, Design, Digital, Tax, Operations, Salesforce, Architect, Sales, Account, Director, Chief, VP, President, Intern, Co-op.</li>
+    <li>Jobs posted more than 7 days ago (they leave the board by themselves).</li>
+  </ul>
+  <img class="shot" src="shots/12.png" alt="Always on">
+
+  <h2>12. Questions and tips</h2>
+  <h3>A job disappeared from the board</h3>
+  <p>Its posting is more than 7 days old, or the employer closed it. Jobs you applied to stay in Jobs Opened.</p>
+  <h3>The Apply page doesn't open or asks me to sign in</h3>
+  <p>Some employers' sites are slow or need an account on their own system. That's the employer's page, not the platform. Try again, or move to the next job.</p>
+  <h3>I marked a job as Applied by mistake</h3>
+  <p>Jobs Opened → <strong>Unmark</strong>.</p>
+  <h3>How fresh is the board?</h3>
+  <p>The sidebar shows the current US Eastern time and what is being fetched right now. New jobs appear within minutes of being posted.</p>
+  <h3>Need help?</h3>
+  <p>Ask the admin. Watch the short video in <strong>User Guide</strong> for a quick tour.</p>
+</section>
+
+</body>
+</html>
